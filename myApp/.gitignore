@@ -1,0 +1,58 @@
+# Expo & React Native
+.expo/
+.expo-shared/
+.expo/*
+
+# React Native build folders
+android/
+ios/
+build/
+dist/
+
+# Bundler
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# Node modules
+node_modules/
+
+# Metro cache
+.expo/web/cache/
+.expo/web/*.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*.local
+
+# VSCode settings
+.vscode/
+.idea/
+
+# Expo's generated files
+.expo/web-build/
+web-build/
+
+# Babel
+.babelrc
+babel.config.js
+
+# Cache folders
+.cache/
+tmp/
+temp/
+
+# TypeScript build
+*.tsbuildinfo
+
+# Package manager lockfiles (keep only the one you actually use)
+# Uncomment the one you want to ignore:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
